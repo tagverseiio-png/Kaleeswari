@@ -1,0 +1,66 @@
+{
+  "hero": {
+    "titleTop": "The",
+    "titleMiddle": "Royal",
+    "titleBottom": "Brew.",
+    "description": "Refining the tradition of Madras Chai since 1980. Experience serenity in every sip.",
+    "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&q=80&w=2000"
+  },
+  "homeQuote": "Tea is liquid wisdom. We curate the finest leaves from the Nilgiris to bring you a cup that is both timeless and contemporary.",
+  "homeSignatureQuote": "The art of tea lies in the patience of the brew.",
+  "homeSignatureImage": "https://images.unsplash.com/photo-1579294800821-694d95e86143?auto=format&fit=crop&q=80&w=800",
+  "heritage": {
+    "story": "We began as a whisper in the noisy streets of T. Nagar. A simple brass pot, a charcoal flame, and a recipe passed down through generations.",
+    "mission": "Kaleeswari is not just a tea house; it is a sanctuary. We believe in the luxury of time, the purity of ingredients, and the elegance of a simple conversation over a hot cup of chai.",
+    "image": "https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&q=80&w=800",
+    "stats": [
+      { "label": "Est.", "val": "1980" },
+      { "label": "Location", "val": "Chennai" },
+      { "label": "Sourced", "val": "Nilgiris" },
+      { "label": "Method", "val": "Handcrafted" }
+    ]
+  },
+  "socialLinks": [
+    { "platform": "Instagram", "url": "#" },
+    { "platform": "Facebook", "url": "#" },
+    { "platform": "Twitter", "url": "#" }
+  ],
+  "footerLinks": [
+    { "label": "Privacy", "url": "privacy" },
+    { "label": "Terms", "url": "terms" }
+  ],
+  "privacyContent": [
+    {
+      "title": "Information Collection",
+      "content": "We collect information you provide directly to us, such as when you create an account, place an order, or sign up for our newsletter. This may include your name, email address, phone number, and shipping address."
+    },
+    {
+      "title": "Use of Information",
+      "content": "We use the information we collect to process your orders, communicate with you about products and services, and improve our website experience."
+    },
+    {
+      "title": "Data Security",
+      "content": "We implement reasonable security measures to protect your information. However, no security system is impenetrable and we cannot guarantee the security of our systems 100%."
+    }
+  ],
+  "termsContent": [
+    {
+      "title": "Ordering & Payments",
+      "content": "All orders are subject to availability. Prices are subject to change without notice. We reserve the right to refuse service to anyone for any reason at any time."
+    },
+    {
+      "title": "Intellectual Property",
+      "content": "The content, layout, design, data, and graphics on this website are protected by Indian and international copyright laws. You may not reproduce our content without express written permission."
+    },
+    {
+      "title": "Limitation of Liability",
+      "content": "Kaleeswari Tea House shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your access to or use of, or inability to access or use, the website."
+    }
+  ],
+  "contactDetails": {
+    "address": "12, Wallace Garden, Nungambakkam, Chennai",
+    "phone": "+91 44 2833 4567",
+    "email": "concierge@kaleeswari.com",
+    "hours": "Mon - Sun: 06:00 - 22:00"
+  }
+}

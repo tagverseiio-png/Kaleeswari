@@ -1,0 +1,25 @@
+{
+  "name": "kaleeswari",
+  "version": "1.0.0",
+  "description": "\"its fucking tea site\"",
+  "license": "ISC",
+  "author": "dellano samuel fernandez",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security",
+    "jsonwebtoken": "^9.0.3",
+    "mariadb": "^3.4.5",
+    "multer": "^2.0.2",
+    "path": "^0.12.7",
+    "proper-lockfile": "^4.1.2",
+    "resend": "^6.6.0"
+  }
+}
