@@ -84,7 +84,7 @@ export const initialMenuItems: MenuItem[] = [
   { id: 8, name: "Chilli Cheese Toast", price: 80, category: "Pairings", description: "Sourdough toast topped with cheddar and green chillies.", popular: false, image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&q=80&w=600" },
 ];
 
-export const logoUrl = "https://i.ibb.co/9ffFS7R/Kaleeswari-Tea-House-Logo-removebg-preview.png";
+export const logoUrl = "https://png.pngtree.com/png-vector/20230120/ourlarge/pngtree-natural-tea-logo-png-image_6567618.png";
 
 const initialSiteConfig: SiteConfig = {
   hero: {
